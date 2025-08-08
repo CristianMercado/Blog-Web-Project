@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: lightgrey;
+}
+
+.main_title {
+    width: 100%;
+    background-color: white;
+    height: 10vw;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1vw;
+}
+
+.main_title h1 {
+    margin: 0;
+    font-size: 3vw;
+}
+
+.create_button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 2vw;
+}
+
+.create_button a {
+    width: 50%;
+    height: 4vw;
+    background-color: white;
+    font-size: 3vw;
+    text-decoration: none;
+    color: black;
+    border-radius: 1vw;
+}
+
+.create_button a:hover {
+    filter: invert(1);
+}
+
+.posts {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1vw;
+}
+
+.post_container {
+    background-color: white;
+    width: 80%;
+    text-align: center;
+    margin-top: 2vw;
+    border-radius: 1vw;
+}
+
+.form_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    height: 40vw;
+}
+
+form input {
+    width: 50%;
+    height: 3vw;
+    margin-bottom: 2vw;
+    border-radius: 1vw;
+}
+
+form input:hover {
+    filter: invert(1);
+}
+
+#title {
+    width: 20%;
+    text-align: center;
+    height: 2vw;
+}
+
+#description {
+    margin-bottom: 2vw;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+.buttons form {
+    height: 1vw;
+    margin-bottom: 1vw;
+    width: 10vw;
+}
+
+@media (max-width: 480px) {
+    .main_title {
+        height: 50vw;
+        font-size: 4vw;
+    }
+
+    .main_title h1 {
+        font-size: 12vw;
+    }
+    
+    .title p {
+        width: 90%;
+        margin-left: 5vw;
+    }
+
+    .create_button {
+        margin-top: 5vw;
+    }
+
+    .create_button a {
+        width: 90%;
+        height: 15vw;
+        font-size: 12vw;
+    }
+
+    .posts {
+        font-size: 4vw;
+    }
+
+    .post_container {
+        width: 90%;
+    }
+
+    .buttons form {
+        width: 30vw;
+        height: 6vw;
+    }
+
+    .buttons form input {
+        height: 10vw;
+    }
+
+    .form_content form input {
+        width: 50vw;
+        height: 10vw;
+    }
+
+    .form_content form textarea{
+        width: 100%;
+    }
+
+    #title {
+        width: 50vw;
+        height: 10vw;
+    }
+}

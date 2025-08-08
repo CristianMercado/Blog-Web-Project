@@ -1,0 +1,37 @@
+<%- include('templates/header.ejs') %>
+
+<div class="main_title">
+    <div class="title">
+        <h1>My Blog Website</h1>
+        <p>Web project created with HTML, CSS and JavaScript using tools such as Node.js and Express with the aim of improving my Full Stack developer skills.</p>
+    </div>
+</div>
+
+<div class="create_button">
+    <a href="/create">Create New Blog</a>
+</div>
+
+<div class="posts">
+<% if (locals.posts) {%>
+    <% posts.forEach((post, index)=>{ %>
+        <div class="post_container">
+            <h2><%= post.title %></h2>
+            <small><%= post.date %></small>
+            <p><%= post.description %></p>
+            <div class="buttons">
+                <form action="/update" method="post">
+                    <input type="hidden" name="id" value="<%= index %>">
+                    <input type="submit" value="Edit">
+                </form>
+                <form action="/delete" method="post">
+                    <input type="hidden" name="id" value="<%= index %>">
+                    <input type="submit" value="Delete">
+                </form>
+            </div>
+        </div>
+    <%}) %>
+<% } %>
+</div>
+
+
+<%- include('templates/footer.ejs') %>
